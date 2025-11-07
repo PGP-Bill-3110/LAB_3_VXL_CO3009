@@ -1,0 +1,9 @@
+../Core/Src/button.c:19:5:isButton1_Pressed	2
+../Core/Src/button.c:26:5:isButton2_Pressed	2
+../Core/Src/button.c:33:5:isButton3_Pressed	2
+../Core/Src/button.c:40:5:isButton1_Pressed_Long	2
+../Core/Src/button.c:47:5:isButton2_Pressed_Long	2
+../Core/Src/button.c:54:5:isButton3_Pressed_Long	2
+../Core/Src/button.c:62:6:getKeyInput1	7
+../Core/Src/button.c:86:6:getKeyInput2	7
+../Core/Src/button.c:110:6:getKeyInput3	7

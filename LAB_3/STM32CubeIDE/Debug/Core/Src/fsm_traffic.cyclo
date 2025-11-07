@@ -1,0 +1,2 @@
+../Core/Src/fsm_traffic.c:10:6:fsm_traffic_lane1_run	8
+../Core/Src/fsm_traffic.c:41:6:fsm_traffic_lane2_run	8

@@ -1,0 +1,14 @@
+../Core/Src/traffic_2_lane.c:3:6:red_1	8	static
+../Core/Src/traffic_2_lane.c:9:6:green_1	8	static
+../Core/Src/traffic_2_lane.c:15:6:yellow_1	8	static
+../Core/Src/traffic_2_lane.c:21:6:red_2	8	static
+../Core/Src/traffic_2_lane.c:27:6:green_2	8	static
+../Core/Src/traffic_2_lane.c:33:6:yellow_2	8	static
+../Core/Src/traffic_2_lane.c:39:6:off_lane1	8	static
+../Core/Src/traffic_2_lane.c:44:6:off_lane2	8	static
+../Core/Src/traffic_2_lane.c:50:6:off_redgreen_lane1	8	static
+../Core/Src/traffic_2_lane.c:54:6:off_redyellow_lane1	8	static
+../Core/Src/traffic_2_lane.c:58:6:off_greenyellow_lane1	8	static
+../Core/Src/traffic_2_lane.c:63:6:off_redgreen_lane2	8	static
+../Core/Src/traffic_2_lane.c:67:6:off_redyellow_lane2	8	static
+../Core/Src/traffic_2_lane.c:71:6:off_greenyellow_lane2	8	static

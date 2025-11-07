@@ -1,0 +1,4 @@
+../Core/Src/display7SEG.c:3:6:display7SEG	11
+../Core/Src/display7SEG.c:86:6:display7SEG_2	11
+../Core/Src/display7SEG.c:177:6:update7SEG	3
+../Core/Src/display7SEG.c:192:6:update7SEG_lane2	3
